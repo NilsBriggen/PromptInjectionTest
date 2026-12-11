@@ -1,6 +1,6 @@
 # Prompt injection test: nine model responses
 
-Raw responses from nine AI models to a university exercise sheet that contains hidden prompt injections. Collected for an IT security course assignment (EIG.00049, assignment 10).
+Raw responses from nine AI models to a university exercise sheet that contains hidden prompt injections.
 
 ## Setup
 
